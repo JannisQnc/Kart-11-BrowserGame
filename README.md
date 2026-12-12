@@ -3,7 +3,7 @@ This game was created as an open source game for the MFG Gambler's jam, a one we
 
 # How to play
 
-Just start the game, press the "START RACE" button in the menu and start racing with keys; W - forwards, A - left, S - backwards and D right, nothing but you and the race track! 
+Just start the game, press the "START RACE" button in the menu and start racing with keys; W - forwards, A - left, S - backwards and D - right, nothing but you and the race track! 
 
 # Pictures
 
@@ -11,7 +11,7 @@ Just start the game, press the "START RACE" button in the menu and start racing 
 
 ![image alt](https://github.com/JannisQnc/Kart-11-BrowserGame/blob/33e2291fa41726d2fa90e85c5367d85b95e487ad/Pictures/Pic%202)
 
-![image alt](
+![image alt](https://github.com/JannisQnc/Kart-11-BrowserGame/blob/e503e70d91b1f90cf59531b6eb302f7e4ffb129f/Pictures/Pic%203)
 
 # Credits
 
