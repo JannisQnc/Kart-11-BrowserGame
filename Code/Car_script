@@ -1,0 +1,19 @@
+extends VehicleBody3D
+
+@export var MAX_STEER = 0.9
+@export var ENGINE_POWER = 300
+
+@onready var engine_sound = $EngineSound
+
+func _ready():
+	engine_sound.play()
+
+func _physics_process(delta):
+	steering = move_toward(steering, Input.get_axis("right", "left") * MAX_STEER, delta * 5)
+	engine_force = Input.get_axis("down", "up") * ENGINE_POWER
+	
+	var speed = linear_velocity.length()
+
+	engine_sound.pitch_scale = clamp(0.7 + speed / 40.0, 0.7, 2.0)
+	
+	engine_sound.volume_db = clamp(-18.0 + speed * 0.25, -18.0, 0.0)
