@@ -1,0 +1,50 @@
+@tool
+extends Path3D
+
+@export var spacing: float = 4.0
+@export var generate_now: bool = false:
+	set(value):
+		generate_now = value
+		if value and is_inside_tree():
+			generate_rails()
+			generate_now = false
+
+func generate_rails():
+	if not curve:
+		push_error("No Curve3D found on Path3D!")
+		return
+		
+	for child in get_children():
+		if child.name.begins_with("Rail_"):
+			child.queue_free()
+			
+	var template = get_node_or_null("PathFollow3D")
+	if not template:
+		push_error("PathFollow3D not found!")
+		return
+		
+	var path_length = curve.get_baked_length()
+	var current_distance = 0.0
+	var index = 0
+	var root = get_tree().edited_scene_root
+	
+	while current_distance < path_length:
+		var curve_xform = curve.sample_baked_with_rotation(current_distance, true, true)
+		
+		for model in template.get_children():
+			var copy = model.duplicate()
+			copy.name = "Rail_" + str(index)
+			copy.scene_file_path = ""
+			add_child(copy)
+			set_owner_recursive(copy, root)
+			copy.transform = curve_xform * model.transform
+			index += 1
+			
+		current_distance += spacing
+		
+	print("SUCCESS! Generated ", index, " rails with collision.")
+
+func set_owner_recursive(node: Node, owner_node: Node):
+	node.owner = owner_node
+	for child in node.get_children(true):
+		set_owner_recursive(child, owner_node)
