@@ -9,7 +9,7 @@ Just start the game, press the "START RACE" button in the menu and start racing 
 
 ![image alt](https://github.com/JannisQnc/Kart-11-BrowserGame/blob/8761f68ef0ed15203762806273d1e095eb6522e0/Pictures/Pic%201)
 
-![image alt](
+![image alt](https://github.com/JannisQnc/Kart-11-BrowserGame/blob/33e2291fa41726d2fa90e85c5367d85b95e487ad/Pictures/Pic%202)
 
 ![image alt](
 
