@@ -1,5 +1,7 @@
 # Kart-11-BrowserGame
-This game was created as an open source game for the MFG Gambler's jam, a one week game jam on itch.io , the jam's theme was "crancked up to 11", explaining the name. It's a simple single-player kart race to quickly try out for fun. But with a catch! the speed is cranked up to 11 so how smooth can you race through the course? Try it out. The game was created with the Godot game engine and GDscript programming language. 
+This game was created as an open source game for the MFG Gambler's jam, a one week game jam on itch.io , the jam's theme was "crancked up to 11", explaining the name. It's a simple single-player kart race to quickly try out for fun. But with a catch! the speed is cranked up to 11 so how smooth can you race through the course? Try it out. The game was created with the Godot game engine and GDscript programming language.
+
+Try it out on itch.io: https://jannisqnc.itch.io/kart-11
 
 # How to play
 
